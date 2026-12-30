@@ -1,0 +1,65 @@
+{
+  "name": "@crisplo/us-tariff-audit-mcp",
+  "mcpName": "com.crisplo/us-tariff-audit-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency local MCP server (stdio JSON-RPC 2.0) for post-$800 de minimis U.S. tariff & DDP landed cost estimation and carrier brokerage invoice auditing.",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ww1049282751/us-tariff-audit-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ww1049282751/us-tariff-audit-mcp/issues"
+  },
+  "bin": {
+    "crisplo-us-tariff-audit-mcp": "./bin/cli.js",
+    "us-tariff-audit-mcp": "./bin/cli.js"
+  },
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./tools": "./src/tools.js",
+    "./engine": "./src/tariff-engine.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test tests/*.test.js",
+    "check:syntax": "node --check bin/cli.js && node --check src/tariff-engine.js && node --check src/tools.js && node --check src/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "us-tariff",
+    "de-minimis",
+    "section-321",
+    "ddp",
+    "landed-cost",
+    "ecommerce",
+    "cross-border",
+    "customs-brokerage",
+    "shipping-invoice-audit",
+    "claude-desktop",
+    "cursor",
+    "crisplo"
+  ],
+  "author": "Crisplo",
+  "homepage": "https://crisplo.com/free-us-tariff-audit",
+  "license": "MIT",
+  "dependencies": {}
+}
