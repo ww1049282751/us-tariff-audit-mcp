@@ -148,11 +148,11 @@ Audits UPS, FedEx, DHL, USPS, or broker customs invoice line items (structured J
 
 ---
 
-## Free Browser Calculator & Visual Audit Tool
+## Free Browser Calculator & Pro Batch Audit Tool
 
-Prefer a visual interactive landed-cost calculator or CSV invoice checker in the browser without installing Node.js?
+Prefer a visual interactive landed-cost calculator or multi-file CSV carrier invoice audit in the browser without installing Node.js?
 
-- **Crisplo Free U.S. Tariff & DDP Landed Cost Audit**: https://crisplo.com/free-us-tariff-audit
+- **Crisplo Free U.S. Tariff & DDP Landed Cost Audit** (browser-local, zero upload; optional Pro batch export pack): https://crisplo.com/free-us-tariff-audit
 
 ---
 

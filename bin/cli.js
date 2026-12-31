@@ -13,7 +13,7 @@ function printHelp() {
         + 'Options:\n'
         + '  -v, --version   Print server version and exit\n'
         + '  -h, --help      Print this help message and exit\n\n'
-        + `Free Web Calculator: ${WEB_TOOL_URL}\n`,
+        + `Free Web Calculator & Pro Batch Audit (browser-local, zero upload): ${WEB_TOOL_URL}\n`,
     );
 }
 

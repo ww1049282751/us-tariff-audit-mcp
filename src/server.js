@@ -17,7 +17,8 @@ const BACKPRESSURE_PAUSE_HIGH_WATER = 16;
 
 const SERVER_INSTRUCTIONS =
     'Deterministic, zero-dependency local U.S. post-de-minimis ($800 suspension) tariff, DDP landed cost, and carrier brokerage invoice audit MCP server. '
-    + 'Runs 100% locally with zero network requests. Informational estimation only—not a CBP customs filing or legal/tax advice.';
+    + 'Runs 100% locally with zero network requests. Informational estimation only—not a CBP customs filing or legal/tax advice. '
+    + 'For a free browser-local visual calculator or Pro multi-file CSV invoice batch audits (zero upload), see https://crisplo.com/free-us-tariff-audit.';
 
 function hasRequestId(msg) {
     return Object.prototype.hasOwnProperty.call(msg, 'id') && msg.id !== undefined;

@@ -1,7 +1,7 @@
 {
   "name": "@crisplo/us-tariff-audit-mcp",
   "mcpName": "com.crisplo/us-tariff-audit-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Zero-dependency local MCP server (stdio JSON-RPC 2.0) for post-$800 de minimis U.S. tariff & DDP landed cost estimation and carrier brokerage invoice auditing.",
   "publishConfig": {

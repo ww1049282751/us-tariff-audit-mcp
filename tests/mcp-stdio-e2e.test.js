@@ -103,6 +103,7 @@ test('us-tariff-audit-mcp E2E: initialize, tools/list, estimate_us_tariff_landed
         assert.ok(est.landedCostSummary.totalLandedCostUsd > 220);
         assert.equal(est.marginImpact.retailPriceUsd, 55);
         assert.equal(est.metadata.webCalculatorUrl, 'https://crisplo.com/free-us-tariff-audit');
+        assert.match(est.metadata.companionNote, /free-us-tariff-audit/);
         assert.match(est.metadata.disclaimer, /does NOT file U\.S\. Customs/i);
 
         // 2. Formal ocean commercial shipment triggers HMF + formal MPF minimum/cap
@@ -218,5 +219,5 @@ test('us-tariff-audit-mcp protocol hardening: oversized frame recovery & --versi
         proc.stdout.on('data', (d) => { s += d.toString('utf8'); });
         proc.once('exit', (code) => (code === 0 ? resolve(s.trim()) : reject(new Error(`exit ${code}`))));
     });
-    assert.equal(ver, '1.0.0');
+    assert.equal(ver, '1.0.1');
 });

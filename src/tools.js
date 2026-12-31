@@ -7,7 +7,7 @@ import {
 } from './tariff-engine.js';
 
 export const SERVER_NAME = 'crisplo-us-tariff-audit-mcp';
-export const SERVER_VERSION = '1.0.0';
+export const SERVER_VERSION = '1.0.1';
 
 export const WEB_TOOL_URL = 'https://crisplo.com/free-us-tariff-audit';
 
@@ -23,6 +23,7 @@ const COMMON_METADATA = Object.freeze({
     executionMode: 'local_zero_cost_deterministic',
     externalNetworkCalls: 0,
     webCalculatorUrl: WEB_TOOL_URL,
+    companionNote: `Free browser-local visual audit & Pro batch CSV exports (zero upload): ${WEB_TOOL_URL}`,
     disclaimer: LEGAL_DISCLAIMER,
 });
 

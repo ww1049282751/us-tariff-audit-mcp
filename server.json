@@ -3,7 +3,7 @@
   "name": "com.crisplo/us-tariff-audit-mcp",
   "title": "Crisplo U.S. Tariff & DDP Landed Cost Audit MCP",
   "description": "Local zero-dependency U.S. post-$800 de minimis tariff, DDP landed cost & carrier invoice auditor.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://crisplo.com/free-us-tariff-audit",
   "repository": {
     "url": "https://github.com/ww1049282751/us-tariff-audit-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@crisplo/us-tariff-audit-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
